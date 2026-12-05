@@ -13,21 +13,26 @@
   <a href="https://www.linkedin.com/in/aaditya-rajput-b23088297/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="aadityarajput639757@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach_Me-red?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
+<a href="https://mail.google.com/mail/?view=cm&to=aadityarajput639757@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/EMAIL-REACH_ME-red?style=for-the-badge&logo=gmail"/>
+</a>
 
 ---
 
-## 👩‍💻 About Me
 
-- 🎓 I'm pursuing B.Tech in Computer Science.
-- 📊 Interested in Data Analytics.
-- 🐍 Learning Python and SQL.
-- 📈 Working with Power BI and Excel.
-- 🚀 Building real-world projects.
-- 🎯 Looking for opportunities to learn and grow.
+## 👨‍💻 About Me
+
+I'm a Computer Science student passionate about exploring data and turning raw information into meaningful insights. I enjoy working with datasets, discovering patterns, and presenting findings through clear and interactive visualizations.
+
+My interest lies in Data Analytics, where I use Python, SQL, Power BI, and Excel to analyze data and solve business problems.
+
+- 🔍 I enjoy exploring datasets and finding meaningful insights.
+- 📊 I believe a good dashboard should tell a story and answer important business questions.
+- 🐍 I work with Python, Pandas, NumPy, Matplotlib, and Seaborn.
+- 📈 I use Power BI and Excel to create meaningful visualizations.
+- 🎯 Continuously learning and improving my Data Analytics skills.
+- 🚀 Building practical projects to strengthen my analytical thinking.
+
 
 ---
 
@@ -44,18 +49,18 @@
 ---
 
 
-## 🚀 My Projects
 
-| Project | Tools |
-|---|---|
-| 📊 [Super Store Sales Analysis](https://github.com/aaditya223452/Super_Store_Sales_Analysis) | Python, Excel |
-| 🏦 [Credit Card Customer Analytics](https://github.com/aaditya223452/Credit-Card-Customer-Analytics) | Python, SQL, Power BI |
+## 🚀 Some Featured Projects
 
----
+| Project | Domain | Tools |
+|---|---|---|
+| 📊 [Super Store Sales Analysis](https://github.com/aaditya223452/Super_Store_Sales_Analysis) | Retail & Sales | Python, Excel |
+| 🏦 [Credit Card Customer Analytics](https://github.com/aaditya223452/Credit-Card-Customer-Analytics) | Financial Services | Python, SQL, Power BI |
+
 
 ## 🎓 Education & Certifications
 
-- 🎓 B.Tech in Computer Science
+- 🎓 B.Tech in Computer Science & Engineering
 - 📜 Data Analytics Certification – Ducat India
 
   **Certificate Number:** `31122022884736120`
